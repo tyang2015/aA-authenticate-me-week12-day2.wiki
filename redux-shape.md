@@ -1,6 +1,6 @@
 ## Redux-shape
 
-## AirBnb, HipCamp, CouchSurf Store Shape:
+## AirBnb
 <!-- store = {
     session: {},
     spots: {
