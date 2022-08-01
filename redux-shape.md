@@ -28,14 +28,14 @@ store = {
                         user: {userData for who reviewed}
                     }
             },
-            images: {normalizedImageData}
+            Reviews: [{reviewData}],
+
         }
     }
     bookings: {
         bookingId: {
             bookingData,
-            user: {userData of user that booked}.
-            spot: {spotData for the booking}
+            Spot: {spotData for the booking}
         },
     
     }
