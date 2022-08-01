@@ -29,8 +29,7 @@ store = {
                     }
             },
             images: {normalizedImageData}
-        },
-        optionalOrderedList: []
+        }
     }
     bookings: {
         bookingId: {
@@ -38,7 +37,7 @@ store = {
             user: {userData of user that booked}.
             spot: {spotData for the booking}
         },
-        optionalOrderedList: []
+    
     }
 }
 ```
